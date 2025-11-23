@@ -1,4 +1,4 @@
-<?php
+<h
 
 namespace App\Filament\Resources;
 
@@ -63,7 +63,7 @@ class ProductResource extends Resource
 
         if (is_null($productId)) {
             $components[] = Forms\Components\Select::make('product_id')
-                ->label('Existing product')
+                ->label(__('Existing product')
                 ->searchable(['title'])
                 ->getSearchResultsUsing(fn (string $search): array => auth()->user()->products()->where('title', 'like', "%{$search}%"
                 )
@@ -75,12 +75,12 @@ class ProductResource extends Resource
         }
 
         $components[] = TextInput::make('url')
-            ->label('Product URL')
+            ->label(__('Product URL'))
             ->hintIcon(Icons::Help->value, 'The domain of the URL must be in the list of available stores')
             ->rules([new StoreUrl]);
 
         $components[] = Forms\Components\Toggle::make('create_store')
-            ->label('Create store if it doesn\'t exist')
+            ->label(__('Create store if it doesn\'t exist'))
             ->hintIcon(Icons::Help->value, 'Attempt to create automatically create a store. Does not always work')
             ->default(true);
 
@@ -95,11 +95,11 @@ class ProductResource extends Resource
         return [
             Forms\Components\Section::make('Basics')->schema([
                 TextInput::make('title')
-                    ->label('Product title')
+                    ->label(__('Product title'))
                     ->hintIcon(Icons::Help->value, 'The name of the product'),
 
                 TextInput::make('image')
-                    ->label('Image Url')
+                    ->label(__('Image Url'))
                     ->hintIcon(Icons::Help->value, 'The Image URL of the product'),
 
                 Forms\Components\Select::make('status')
@@ -123,12 +123,12 @@ class ProductResource extends Resource
                     ->nullable()
                     ->preload(),
                 Forms\Components\Select::make('weight')
-                    ->label('Homepage sort order')
+                    ->label(__('Homepage sort order'))
                     ->hintIcon(Icons::Help->value, 'The lower the number the higher it will appear on the homepage')
                     ->default('0')
                     ->options(collect(range(-50, 50))->mapWithKeys(fn ($value) => [strval($value) => strval($value)])->all()),
                 Forms\Components\Toggle::make('favourite')
-                    ->label('Favourite')
+                    ->label(__('Favourite'))
                     ->hintIcon(Icons::Help->value, 'Mark this product as favourite')
                     ->default(true),
             ])
@@ -163,7 +163,7 @@ class ProductResource extends Resource
                             ->width(60)
                             ->height(60)
                             ->extraImgAttributes(['class' => 'rounded-md p-1 bg-white mr-2'])
-                            ->label('Image')
+                            ->label(__('Image'))
                             ->url(fn ($record): string => $record->action_urls['view'])
                             ->grow(false),
 
@@ -183,7 +183,7 @@ class ProductResource extends Resource
                             TextColumn::make('tags')
                                 ->color(Color::Gray)
                                 ->formatStateUsing(fn ($record): string => $record->tags->pluck('name')->join(', '))
-                                ->label('Tags')
+                                ->label(__('Tags'))
                                 ->url(null)
                                 ->grow(false)
                                 ->extraAttributes(['class' => 'mt-2 text-xs']),
@@ -191,16 +191,16 @@ class ProductResource extends Resource
                     ])->extraAttributes(['class' => 'max-w-md mb-2']),
 
                     ProductCardColumn::make('product_card')
-                        ->label('Detail'),
+                        ->label(__('Detail')),
                 ])->extraAttributes(['class' => 'w-full'])->from('sm'),
             ])
             ->filters([
                 SelectFilter::make('status')
                     ->options(Statuses::class)
-                    ->label('Status')
+                    ->label(__('Status'))
                     ->native(false),
                 SelectFilter::make('lowest_in_period')
-                    ->label('Current price is lowest in')
+                    ->label(__('Current price is lowest in'))
                     ->placeholder('All time')
                     ->options([
                         '7' => 'Last week',
@@ -215,7 +215,7 @@ class ProductResource extends Resource
                     }),
                 SelectFilter::make('tags')
                     ->relationship('tags', 'name')
-                    ->label('Tags')
+                    ->label(__('Tags'))
                     ->multiple()
                     ->native(false),
             ])
