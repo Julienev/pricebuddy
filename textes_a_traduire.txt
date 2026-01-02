@@ -1,0 +1,71 @@
+app/Filament/Resources/LogMessageResource.php:25:    protected static ?string $navigationGroup = 'System';
+app/Filament/Resources/LogMessageResource.php:54:                            ->label('URL')
+app/Filament/Resources/LogMessageResource.php:70:                    ->label('Level')
+app/Filament/Resources/ProductResource.php:66:                ->label('Existing product')
+app/Filament/Resources/ProductResource.php:78:            ->label('Product URL')
+app/Filament/Resources/ProductResource.php:83:            ->label('Create store if it doesn\'t exist')
+app/Filament/Resources/ProductResource.php:98:                    ->label('Product title')
+app/Filament/Resources/ProductResource.php:102:                    ->label('Image Url')
+app/Filament/Resources/ProductResource.php:126:                    ->label('Homepage sort order')
+app/Filament/Resources/ProductResource.php:131:                    ->label('Favourite')
+app/Filament/Resources/ProductResource.php:166:                            ->label('Image')
+app/Filament/Resources/ProductResource.php:186:                                ->label('Tags')
+app/Filament/Resources/ProductResource.php:194:                        ->label('Detail'),
+app/Filament/Resources/ProductResource.php:200:                    ->label('Status')
+app/Filament/Resources/ProductResource.php:203:                    ->label('Current price is lowest in')
+app/Filament/Resources/ProductResource.php:218:                    ->label('Tags')
+app/Filament/Resources/ProductResource.php:265:            ->label(ucfirst($method))
+app/Filament/Resources/ProductResource/Actions/AddSearchResultUrlBulkAction.php:32:        $this->label(__('New product with selected urls'));
+app/Filament/Resources/ProductResource/Actions/AddSearchResultUrlBulkAction.php:112:            $this->label(__('Add selected urls to this product'));
+app/Filament/Resources/ProductResource/Actions/AddUrlAction.php:24:        $this->label(__('Add URL'));
+app/Filament/Resources/ProductResource/Actions/FetchAction.php:22:        $this->label(__('Fetch'));
+app/Filament/Resources/ProductResource/Actions/FetchBulkAction.php:23:        $this->label(__('Fetch prices'));
+app/Filament/Resources/ProductResource/Pages/EditProduct.php:22:                ->label(__('View'))
+app/Filament/Resources/ProductResource/Pages/ViewProduct.php:32:                ->label(__('Edit'))
+app/Filament/Resources/ProductResource/Widgets/CreateViaSearchForm.php:97:                    ->heading($this->product
+app/Filament/Resources/ProductResource/Widgets/CreateViaSearchForm.php:103:                            ->label(__('Product name'))
+app/Filament/Resources/ProductResource/Widgets/CreateViaSearchForm.php:114:                            ->label(__('Start a search'))
+app/Filament/Resources/ProductResource/Widgets/CreateViaSearchTable.php:48:            ->heading('Search results for "'.e(($prefix ? $prefix.' ' : '').$this->searchQuery).'"')
+app/Filament/Resources/ProductResource/Widgets/CreateViaSearchTable.php:60:                    ->label('Min price')
+app/Filament/Resources/ProductResource/Widgets/CreateViaSearchTable.php:68:                    ->label('Max price')
+app/Filament/Resources/ProductResource/Widgets/CreateViaSearchTable.php:108:                        ->label('Title')
+app/Filament/Resources/ProductResource/Widgets/CreateViaSearchTable.php:112:                        ->label('Url')
+app/Filament/Resources/ProductResource/Widgets/CreateViaSearchTable.php:121:                        ->label('Price')
+app/Filament/Resources/ProductResource/Widgets/CreateViaSearchTable.php:129:                        ->label('Store')
+app/Filament/Resources/ProductResource/Widgets/PriceHistoryChart.php:34:    protected static ?string $heading = 'Store price history';
+app/Filament/Resources/ProductResource/Widgets/PriceHistoryChart.php:48:                'label' => $url->store?->name,
+app/Filament/Resources/ProductResource/Widgets/PriceHistoryChart.php:59:            'labels' => $this->getLabels($history),
+app/Filament/Resources/ProductResource/Widgets/UrlsTableWidget.php:23:            ->heading('Product Urls')
+app/Filament/Resources/ProductResource/Widgets/UrlsTableWidget.php:31:                            ->label('Store'),
+app/Filament/Resources/ProductResource/Widgets/UrlsTableWidget.php:33:                            ->label('Url')
+app/Filament/Resources/StoreResource.php:56:                        ->label('Name')
+app/Filament/Resources/StoreResource.php:67:                            TextInput::make('domain')->label('Domain'),
+app/Filament/Resources/StoreResource.php:83:                    ->label('Scrape Strategy')
+app/Filament/Resources/StoreResource.php:97:                        ->label('Settings')
+app/Filament/Resources/StoreResource.php:122:                    ->label('Product URL')
+app/Filament/Resources/StoreResource.php:150:                        ->label('Scraper')
+app/Filament/Resources/StoreResource.php:165:                    ->label('Scraper'),
+app/Filament/Resources/StoreResource.php:201:                ->label('Type')
+app/Filament/Resources/StoreResource.php:208:                ->label('Value')
+app/Filament/Resources/StoreResource.php:214:                ->label('Prepend')
+app/Filament/Resources/StoreResource.php:217:                ->label('Append')
+app/Filament/Resources/StoreResource/Actions/ImportStoreAction.php:24:        $this->label(__('Import'));
+app/Filament/Resources/StoreResource/Actions/ImportStoreAction.php:36:                ->label('JSON to import')
+app/Filament/Resources/StoreResource/Actions/ImportStoreAction.php:41:                ->label('Edit store after saving')
+app/Filament/Resources/StoreResource/Actions/ShareStoreAction.php:22:        $this->label(__('Share'));
+app/Filament/Resources/StoreResource/Pages/EditStore.php:22:                ->label('Test')->color('gray')
+app/Filament/Resources/StoreResource/Pages/TestStore.php:77:            ->label('Test url scrape')
+app/Filament/Resources/StoreResource/Pages/TestStore.php:88:                ->label(__('Edit')),
+app/Filament/Resources/StoreResource/Pages/Traits/TestAfterEdit.php:11:    public function getSaveAndTestAction(string $label): Action
+app/Filament/Resources/StoreResource/Pages/Traits/TestAfterEdit.php:14:            ->label($label)
+app/Filament/Resources/TagResource.php:33:                            ->label('Name')
+app/Filament/Resources/TagResource.php:36:                            ->label('Sort order')
+app/Filament/Resources/TagResource.php:55:                        ->label(__('Products'))
+app/Filament/Resources/TagResource.php:60:                        ->label(__('Sort order'))
+app/Filament/Resources/UserResource.php:26:    protected static ?string $navigationGroup = 'System';
+app/Filament/Resources/UserResource.php:41:                            ->label('Name')
+app/Filament/Resources/UserResource.php:44:                            ->label('Email')
+app/Filament/Resources/UserResource.php:49:                            ->label('Password')
+app/Filament/Resources/UserResource.php:122:                    ->label(__('User Key'))
+app/Filament/Resources/UserResource.php:145:                    ->label(__('Override tags'))
+app/Filament/Resources/UserResource.php:149:                    ->label(__('Override Config token'))
